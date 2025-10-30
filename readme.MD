@@ -58,4 +58,4 @@ Please note that it is limited to Kubernetes deployments for now.
 
 1. Set env vars (read above).
 
-2. python-lambda-local -t 15 -f lambda_handler lambda_function.py <desired-params>
+2. python-lambda-local -t 15 -f lambda_handler lambda_function.py event.json

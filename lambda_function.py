@@ -88,6 +88,9 @@ def lambda_handler(event, context):
 
 # Template for pod information
 def sysPodTemplate(pod_name, container_name, pull_string, is_exposed):
+    if pull_string is None or len(pull_string) < 2:
+        pull_string = "unknown"
+
     return {
         "name": pod_name,
         "ips": [],
