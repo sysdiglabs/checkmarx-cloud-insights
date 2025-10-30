@@ -8,13 +8,14 @@ __pycache__/
 
 # Distribution / packaging
 .Python
+venv/
+.venv/
 
 .DS_Store
 
 # Specific
 config_environment.txt
 customer-samples/
-venv/
 generated-lambda/
 pluskube-samples/
 sandbox-samples/
